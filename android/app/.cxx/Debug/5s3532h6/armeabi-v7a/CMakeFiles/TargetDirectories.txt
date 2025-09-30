@@ -1,0 +1,2 @@
+E:/Digicode/android/app/.cxx/Debug/5s3532h6/armeabi-v7a/CMakeFiles/edit_cache.dir
+E:/Digicode/android/app/.cxx/Debug/5s3532h6/armeabi-v7a/CMakeFiles/rebuild_cache.dir

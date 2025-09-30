@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "353090322491",
+    "project_id": "digiecs-45c17",
+    "storage_bucket": "digiecs-45c17.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:353090322491:android:d56c114995d3e031f81c1e",
+        "android_client_info": {
+          "package_name": "com.todo.digicode"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCILITsMsSDPqx2dvqq4UhCIbJwxaRoYoc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

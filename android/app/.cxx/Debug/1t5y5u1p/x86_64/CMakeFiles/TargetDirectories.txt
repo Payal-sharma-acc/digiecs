@@ -1,0 +1,2 @@
+E:/PayalDigiEcsGitHub/DigiECSApp/android/app/.cxx/Debug/1t5y5u1p/x86_64/CMakeFiles/edit_cache.dir
+E:/PayalDigiEcsGitHub/DigiECSApp/android/app/.cxx/Debug/1t5y5u1p/x86_64/CMakeFiles/rebuild_cache.dir

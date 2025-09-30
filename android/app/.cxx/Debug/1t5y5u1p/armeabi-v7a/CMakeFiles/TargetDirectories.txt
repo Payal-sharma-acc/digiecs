@@ -1,0 +1,2 @@
+E:/PayalDigiEcsGitHub/DigiECSApp/android/app/.cxx/Debug/1t5y5u1p/armeabi-v7a/CMakeFiles/edit_cache.dir
+E:/PayalDigiEcsGitHub/DigiECSApp/android/app/.cxx/Debug/1t5y5u1p/armeabi-v7a/CMakeFiles/rebuild_cache.dir

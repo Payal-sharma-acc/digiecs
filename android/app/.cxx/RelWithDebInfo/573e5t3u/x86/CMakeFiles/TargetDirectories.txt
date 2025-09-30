@@ -1,0 +1,2 @@
+E:/Digicode/android/app/.cxx/RelWithDebInfo/573e5t3u/x86/CMakeFiles/edit_cache.dir
+E:/Digicode/android/app/.cxx/RelWithDebInfo/573e5t3u/x86/CMakeFiles/rebuild_cache.dir

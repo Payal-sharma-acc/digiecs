@@ -1,0 +1,2 @@
+E:/marigold/DigiECSApp/android/app/.cxx/RelWithDebInfo/4l2b2o3y/x86_64/CMakeFiles/edit_cache.dir
+E:/marigold/DigiECSApp/android/app/.cxx/RelWithDebInfo/4l2b2o3y/x86_64/CMakeFiles/rebuild_cache.dir
